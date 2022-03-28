@@ -7,4 +7,4 @@ Número| Descrição | Classificação | Dependências | Esforço | Relevância 
 3 | O software deve armazenar dados do pedido do cliente | RF | Dependente de 4 | Médio | Alto | Médio
 4 | O software envia um e-mail para o cliente com a chave de ativação | RF | Dependente de 4 | Baixo | Alto | Médio
 5 | O software faz um tutorial de instalação do anti virus | RNF | Nenhuma dependência | Baixo | Baixo | Baixo
-6 | O software mostra a opção de instalação automatica do anti virus, caso o cliente preferir | RF | Dependente de 5| Baixo | Baixo | Baixo
+6 | O software mostra a opção de instalação automatica do antívirus, caso o cliente preferir | RF | Dependente de 5| Baixo | Baixo | Baixo
