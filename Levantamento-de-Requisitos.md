@@ -8,3 +8,4 @@ Número| Descrição | Classificação | Dependências | Esforço | Relevância 
 4 | O software envia um e-mail para o cliente com a chave de ativação | RF | Dependente de 4 | Baixo | Alto | Médio
 5 | O software faz um tutorial de instalação do anti virus | RNF | Nenhuma dependência | Baixo | Baixo | Baixo
 6 | O software mostra a opção de instalação automatica do antívirus, caso o cliente preferir | RF | Dependente de 5| Baixo | Baixo | Baixo
+7 | O software deve possuir varias camadas de proteção e seguranças contra virus | RNF | Nenhuma dependência | Alto | Alto| Alto
