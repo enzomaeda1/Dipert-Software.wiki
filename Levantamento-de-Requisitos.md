@@ -1,4 +1,4 @@
-# Levantamento de Requisitos
+# Requisitos
 
 Número| Descrição | Classificação | Dependências | Esforço | Relevância | Risco 
 :-------- | :----- | :------ | :-------- | :----- | :------ | :-------- 
