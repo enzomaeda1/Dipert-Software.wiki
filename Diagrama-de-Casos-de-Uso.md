@@ -16,14 +16,14 @@
 
 # Dicionário do Diagrama
 
-# Atores
+## Atores
 | Atores  |  
 | ------------------- | 
 |  Cliente |  
 |  Departamento de vendas |
 |  Departamento de Product Key |
 
-# Hierarquia de processos
+## Hierarquia de processos
 | Atores  |  Atividades  |
 | ------------------- | ------------------- |
 |  Cliente |  Cadastra email |
@@ -34,7 +34,7 @@
 | Departamento de Product Key | Cria chave de Produto |
 |  | Envia chave com recibo para email do Cliente  |  
 
-# Casos de uso
+## Casos de uso
 | Casos de Uso  |
 | ------------------- |
 | Cadastra email |
@@ -45,7 +45,7 @@
 | Cria chave de Produto |
 | Envia chave com recibo para email do Cliente  | 
 
-# Dicionário
+## Dicionário
 | Atores                      | Descrição                                                                                                   |
 |-----------------------------|-------------------------------------------------------------------------------------------------------------|
 | Cliente                     | Pessoa Jurídica ou Física que gostaria de adquirir nosso Software.                                          |
