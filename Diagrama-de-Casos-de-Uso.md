@@ -2,6 +2,18 @@
 
 ![](https://github.com/enzomaeda1/Dipert-Software/blob/main/Diagrama%20de%20caso%20de%20uso%20atualizado.png)
 
+### Especificação de Caso de Uso
+## Pagamento do Pedido
+### Descrição
+![](https://github.com/enzomaeda1/Dipert-Software/blob/main/b1.png)
+
+### Fluxo Principal
+![](https://github.com/enzomaeda1/Dipert-Software/blob/main/b2.png)
+
+### Fluxo alternativo
+![](https://github.com/enzomaeda1/Dipert-Software/blob/main/b3.png)
+![](https://github.com/enzomaeda1/Dipert-Software/blob/main/b4.png)
+
 # Atores
 | Atores  |  
 | ------------------- | 
